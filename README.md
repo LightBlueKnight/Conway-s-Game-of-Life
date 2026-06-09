@@ -1,18 +1,14 @@
-## Getting Started
+So this is conway's game of life
+but its weird ok
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+pretty sure its the latest java version
 
-## Folder Structure
+so basically you run the code and so far it makes a 10x10 grid
 
-The workspace contains two folders by default, where:
+which follows the rules of conway's game, but the edge is a 'kill box'.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+it has a few different commands
+Nothing - ticks the board once.
+TICK [# Ticks] - ticks the board whatever number you put, once if you put nothing in the parameter
+MODIFY [SET VALUE] [coordinates] Put the value for the stuff you wanna modify in the second param, true/false, and coordinates in the form of LetterNumber, which are rows and columns.
+I *WILL* Be adding more functionality soon
