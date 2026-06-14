@@ -44,7 +44,7 @@ public class Display {
                         // System.out.println(Arrays.toString(str.substring(11).split(" ")));MOD
 						this.displayBoard.modify(str.substring(11).trim().split(" "), true);
                         this.display();
-						return true;
+						return true;       
 					}
 					if(commandLine[1].equals("FALSE")){
                         this.displayBoard.modify(str.substring(12).trim().split(" "), false);
